@@ -1,2 +1,2 @@
-# Mijn M&I/Partners
+Welkom bij Mijn M&I/Partners.
 
