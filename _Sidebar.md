@@ -1,2 +1,2 @@
-Productie: http://mijn.mxi.nl
-Test: http://mijnmxi.meteor.com
+http://mijn.mxi.nl
+http://mijnmxi.meteor.com
