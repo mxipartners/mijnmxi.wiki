@@ -6,5 +6,5 @@
 * MongoDB: https://docs.mongodb.org/manual/
 
 Een paar specifieke links:
-(CSS) Layout: http://getbootstrap.com/css/
-(Glyph)Icons: http://getbootstrap.com/components/
+* (CSS) Layout: http://getbootstrap.com/css/
+* (Glyph)Icons: http://getbootstrap.com/components/
